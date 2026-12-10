@@ -1354,7 +1354,7 @@
      "#10291D",
      "#0E281B"
     ],
-    "backdropHeight": 760,
+    "backdropHeight": 680,
     "headerAnimation": "https://zatch-sdui.onrender.com/anim/snow.json"
    },
    "sections": [
@@ -1708,6 +1708,15 @@
         ]
        }
       ]
+     }
+    },
+    {
+     "type": "custom",
+     "body": {
+      "type": "box",
+      "edge": "scallop",
+      "color": "#0E281B",
+      "height": 18
      }
     },
     {
