@@ -2,9 +2,9 @@
   "theme": {
     "headerColor": "#B3122B",
     "headerForeground": "#FFFFFF",
-    "headerAnimation": "http://127.0.0.1:8787/anim/snow.json",
+    "headerAnimation": "https://zatch-sdui.onrender.com/anim/snow.json",
     "background": "#FFF8F1",
-    "overlayAnimation": "http://127.0.0.1:8787/anim/confetti.json",
+    "overlayAnimation": "https://zatch-sdui.onrender.com/anim/confetti.json",
     "overlayLoop": false
   },
   "sections": [
