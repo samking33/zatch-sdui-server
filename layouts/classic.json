@@ -1,0 +1,22 @@
+{
+  "sections": [
+    {
+      "type": "banners"
+    },
+    {
+      "type": "live"
+    },
+    {
+      "type": "bargain"
+    },
+    {
+      "type": "followers"
+    },
+    {
+      "type": "topPicks"
+    },
+    {
+      "type": "trending"
+    }
+  ]
+}

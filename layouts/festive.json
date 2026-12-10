@@ -1,0 +1,436 @@
+{
+  "theme": {
+    "headerColor": "#B3122B",
+    "headerForeground": "#FFFFFF",
+    "headerAnimation": "http://127.0.0.1:8787/anim/snow.json",
+    "background": "#FFF8F1",
+    "overlayAnimation": "http://127.0.0.1:8787/anim/confetti.json",
+    "overlayLoop": false
+  },
+  "sections": [
+    {
+      "type": "custom",
+      "body": {
+        "type": "box",
+        "margin": [
+          16,
+          14,
+          16,
+          4
+        ],
+        "radius": 24,
+        "gradient": [
+          "#B3122B",
+          "#7A0C1E"
+        ],
+        "child": {
+          "type": "row",
+          "align": "center",
+          "children": [
+            {
+              "type": "column",
+              "flex": 1,
+              "gap": 6,
+              "padding": [
+                18,
+                18,
+                8,
+                18
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Christmas week on Zatch",
+                  "size": 21,
+                  "weight": 800,
+                  "color": "#FFFFFF",
+                  "lineHeight": 1.15,
+                  "maxLines": 2
+                },
+                {
+                  "type": "text",
+                  "text": "Haggle on gifts before they sell out.",
+                  "size": 13,
+                  "color": "#FFD9C2",
+                  "maxLines": 2
+                },
+                {
+                  "type": "spacer",
+                  "size": 4
+                },
+                {
+                  "type": "button",
+                  "label": "Shop gifts",
+                  "action": {
+                    "type": "product",
+                    "id": "6b0ac85d3550692b8fcaaeee"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795868855819-930530689.jpg",
+              "width": 124,
+              "height": 150
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "live",
+      "style": "rings",
+      "title": "On air now"
+    },
+    {
+      "type": "bargain",
+      "style": "hero",
+      "title": "Gift it for less"
+    },
+    {
+      "type": "custom",
+      "body": {
+        "type": "column",
+        "gap": 12,
+        "padding": [
+          0,
+          18,
+          0,
+          6
+        ],
+        "children": [
+          {
+            "type": "box",
+            "padding": [
+              16,
+              0
+            ],
+            "child": {
+              "type": "text",
+              "text": "Stocking fillers under ₹1,300",
+              "size": 18,
+              "weight": 800
+            }
+          },
+          {
+            "type": "row",
+            "scroll": true,
+            "gap": 12,
+            "padding": [
+              16,
+              0
+            ],
+            "children": [
+              {
+                "type": "column",
+                "gap": 6,
+                "action": {
+                  "type": "product",
+                  "id": "6b0ac85d3550692b8fcaaeee"
+                },
+                "children": [
+                  {
+                    "type": "image",
+                    "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795868855819-930530689.jpg",
+                    "width": 132,
+                    "height": 156,
+                    "radius": 18
+                  },
+                  {
+                    "type": "box",
+                    "width": 132,
+                    "child": {
+                      "type": "text",
+                      "text": "Squeeze The Ideas Over Sized Hoodie",
+                      "size": 12.5,
+                      "weight": 600,
+                      "maxLines": 1
+                    }
+                  },
+                  {
+                    "type": "row",
+                    "gap": 6,
+                    "align": "end",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "₹1,250",
+                        "size": 15,
+                        "weight": 800
+                      },
+                      {
+                        "type": "text",
+                        "text": "₹1,350",
+                        "size": 11.5,
+                        "color": "#787676",
+                        "strike": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "gap": 6,
+                "action": {
+                  "type": "product",
+                  "id": "6b09231c3550692b8fc95795"
+                },
+                "children": [
+                  {
+                    "type": "image",
+                    "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795760995179-163589182.jpg",
+                    "width": 132,
+                    "height": 156,
+                    "radius": 18
+                  },
+                  {
+                    "type": "box",
+                    "width": 132,
+                    "child": {
+                      "type": "text",
+                      "text": "Graphic Streetwear T Shirt",
+                      "size": 12.5,
+                      "weight": 600,
+                      "maxLines": 1
+                    }
+                  },
+                  {
+                    "type": "row",
+                    "gap": 6,
+                    "align": "end",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "₹1,150",
+                        "size": 15,
+                        "weight": 800
+                      },
+                      {
+                        "type": "text",
+                        "text": "₹1,250",
+                        "size": 11.5,
+                        "color": "#787676",
+                        "strike": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "gap": 6,
+                "action": {
+                  "type": "product",
+                  "id": "6b091ed23550692b8fc953eb"
+                },
+                "children": [
+                  {
+                    "type": "image",
+                    "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795760822269-769770080.jpg",
+                    "width": 132,
+                    "height": 156,
+                    "radius": 18
+                  },
+                  {
+                    "type": "box",
+                    "width": 132,
+                    "child": {
+                      "type": "text",
+                      "text": "Graphic Streetwear T shirt",
+                      "size": 12.5,
+                      "weight": 600,
+                      "maxLines": 1
+                    }
+                  },
+                  {
+                    "type": "row",
+                    "gap": 6,
+                    "align": "end",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "₹1,100",
+                        "size": 15,
+                        "weight": 800
+                      },
+                      {
+                        "type": "text",
+                        "text": "₹1,250",
+                        "size": 11.5,
+                        "color": "#787676",
+                        "strike": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "gap": 6,
+                "action": {
+                  "type": "product",
+                  "id": "6b0685e73550692b8fc72f49"
+                },
+                "children": [
+                  {
+                    "type": "image",
+                    "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795590586242-821553789.jpg",
+                    "width": 132,
+                    "height": 156,
+                    "radius": 18
+                  },
+                  {
+                    "type": "box",
+                    "width": 132,
+                    "child": {
+                      "type": "text",
+                      "text": "Graphic Streetwear Tee",
+                      "size": 12.5,
+                      "weight": 600,
+                      "maxLines": 1
+                    }
+                  },
+                  {
+                    "type": "row",
+                    "gap": 6,
+                    "align": "end",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "₹1,150",
+                        "size": 15,
+                        "weight": 800
+                      },
+                      {
+                        "type": "text",
+                        "text": "₹1,250",
+                        "size": 11.5,
+                        "color": "#787676",
+                        "strike": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "gap": 6,
+                "action": {
+                  "type": "product",
+                  "id": "6b0676603550692b8fc70d69"
+                },
+                "children": [
+                  {
+                    "type": "image",
+                    "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795586535514-51658312.png",
+                    "width": 132,
+                    "height": 156,
+                    "radius": 18
+                  },
+                  {
+                    "type": "box",
+                    "width": 132,
+                    "child": {
+                      "type": "text",
+                      "text": "Graphic Streetwear Tee",
+                      "size": 12.5,
+                      "weight": 600,
+                      "maxLines": 1
+                    }
+                  },
+                  {
+                    "type": "row",
+                    "gap": 6,
+                    "align": "end",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "₹1,150",
+                        "size": 15,
+                        "weight": 800
+                      },
+                      {
+                        "type": "text",
+                        "text": "₹1,250",
+                        "size": 11.5,
+                        "color": "#787676",
+                        "strike": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "gap": 6,
+                "action": {
+                  "type": "product",
+                  "id": "6afc992e3550692b8fbff271"
+                },
+                "children": [
+                  {
+                    "type": "image",
+                    "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794939284738-341959747.jpg",
+                    "width": 132,
+                    "height": 156,
+                    "radius": 18
+                  },
+                  {
+                    "type": "box",
+                    "width": 132,
+                    "child": {
+                      "type": "text",
+                      "text": "Vedanta Honey",
+                      "size": 12.5,
+                      "weight": 600,
+                      "maxLines": 1
+                    }
+                  },
+                  {
+                    "type": "row",
+                    "gap": 6,
+                    "align": "end",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "₹1,000",
+                        "size": 15,
+                        "weight": 800
+                      },
+                      {
+                        "type": "text",
+                        "text": "₹1,999",
+                        "size": 11.5,
+                        "color": "#787676",
+                        "strike": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "banners"
+    },
+    {
+      "type": "followers",
+      "style": "cards",
+      "title": "Sellers to follow"
+    },
+    {
+      "type": "topPicks",
+      "style": "grid",
+      "title": "Top picks this week"
+    },
+    {
+      "type": "trending",
+      "title": "Trending bits"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "theme": {
+    "headerColor": "#FFFFFF"
+  },
+  "sections": [
+    {
+      "type": "live",
+      "style": "rings",
+      "title": "On air now"
+    },
+    {
+      "type": "bargain",
+      "style": "hero",
+      "title": "Name your price"
+    },
+    {
+      "type": "banners"
+    },
+    {
+      "type": "followers",
+      "style": "cards",
+      "title": "Sellers to follow"
+    },
+    {
+      "type": "topPicks",
+      "style": "grid",
+      "title": "Top picks this week"
+    },
+    {
+      "type": "trending",
+      "title": "Trending bits"
+    }
+  ]
+}
