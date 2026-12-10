@@ -1,0 +1,1280 @@
+{
+  "theme": {
+    "chrome": "immersive",
+    "cartPill": true,
+    "background": "#FFFFFF",
+    "backdropHeight": 640,
+    "backdrop": [
+      "#CAFE38",
+      "#DDFF7A",
+      "#F0FFC4",
+      "#FFFFFF"
+    ],
+    "searchHints": [
+      "sarees",
+      "kurta set",
+      "hoodies",
+      "rings",
+      "skincare",
+      "honey",
+      "denim"
+    ]
+  },
+  "sections": [
+    {
+      "type": "custom",
+      "body": {
+        "type": "column",
+        "gap": 10,
+        "padding": [
+          12,
+          4,
+          12,
+          14
+        ],
+        "align": "stretch",
+        "children": [
+          {
+            "type": "box",
+            "height": 70,
+            "child": {
+              "type": "rotator",
+              "interval": 2800,
+              "children": [
+                {
+                  "type": "column",
+                  "align": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "ZATCH WEEK",
+                      "size": 36,
+                      "weight": 800,
+                      "italic": true,
+                      "spacing": -1.5,
+                      "lineHeight": 1.05
+                    },
+                    {
+                      "type": "text",
+                      "text": "Name your price on everything",
+                      "size": 12,
+                      "weight": 700
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "align": "center",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Straight from",
+                      "size": 12,
+                      "weight": 600
+                    },
+                    {
+                      "type": "text",
+                      "text": "sellers across India",
+                      "size": 24,
+                      "weight": 800,
+                      "spacing": -0.6
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "box",
+            "color": "#B3FFFFFF",
+            "radius": 14,
+            "padding": [
+              14,
+              9
+            ],
+            "child": {
+              "type": "row",
+              "align": "center",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "box",
+                  "flex": 1,
+                  "child": {
+                    "type": "text",
+                    "text": "Watch a video, make an offer, pay only if the seller agrees",
+                    "size": 12,
+                    "weight": 600,
+                    "maxLines": 2
+                  }
+                },
+                {
+                  "type": "box",
+                  "color": "#292526",
+                  "radius": 20,
+                  "width": 22,
+                  "height": 22,
+                  "child": {
+                    "type": "text",
+                    "text": "›",
+                    "size": 15,
+                    "weight": 700,
+                    "color": "#FFFFFF",
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "type": "row",
+            "gap": 8,
+            "children": [
+              {
+                "type": "box",
+                "flex": 5,
+                "color": "#FFFFFF",
+                "radius": 18,
+                "height": 244,
+                "padding": [
+                  8,
+                  12,
+                  8,
+                  8
+                ],
+                "child": {
+                  "type": "column",
+                  "align": "center",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "TOP DEALS",
+                      "size": 17,
+                      "weight": 800,
+                      "spacing": -0.4
+                    },
+                    {
+                      "type": "rotator",
+                      "interval": 2200,
+                      "children": [
+                        {
+                          "type": "column",
+                          "align": "center",
+                          "gap": 5,
+                          "action": {
+                            "type": "product",
+                            "id": "6afbef333550692b8fbf0438"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "₹1,250",
+                              "size": 11,
+                              "color": "#787676",
+                              "strike": true
+                            },
+                            {
+                              "type": "box",
+                              "color": "#292526",
+                              "radius": 8,
+                              "padding": [
+                                9,
+                                3
+                              ],
+                              "child": {
+                                "type": "text",
+                                "text": "₹900",
+                                "size": 15,
+                                "weight": 800,
+                                "color": "#FFFFFF"
+                              }
+                            },
+                            {
+                              "type": "box",
+                              "width": 104,
+                              "child": {
+                                "type": "text",
+                                "text": "Sandos Dragon Cut Men's Graphic Print Sleeveless Hoodie",
+                                "size": 11.5,
+                                "weight": 600,
+                                "align": "center",
+                                "maxLines": 1
+                              }
+                            },
+                            {
+                              "type": "image",
+                              "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794895773626-975676353.jpg",
+                              "width": 104,
+                              "height": 104,
+                              "radius": 14
+                            }
+                          ]
+                        },
+                        {
+                          "type": "column",
+                          "align": "center",
+                          "gap": 5,
+                          "action": {
+                            "type": "product",
+                            "id": "6afbeb7b3550692b8fbefed3"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "₹1,150",
+                              "size": 11,
+                              "color": "#787676",
+                              "strike": true
+                            },
+                            {
+                              "type": "box",
+                              "color": "#292526",
+                              "radius": 8,
+                              "padding": [
+                                9,
+                                3
+                              ],
+                              "child": {
+                                "type": "text",
+                                "text": "₹900",
+                                "size": 15,
+                                "weight": 800,
+                                "color": "#FFFFFF"
+                              }
+                            },
+                            {
+                              "type": "box",
+                              "width": 104,
+                              "child": {
+                                "type": "text",
+                                "text": "El Pelo Men's Premium One-Sided Floral Embroidered Light-Weight Satin Shirt",
+                                "size": 11.5,
+                                "weight": 600,
+                                "align": "center",
+                                "maxLines": 1
+                              }
+                            },
+                            {
+                              "type": "image",
+                              "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794894846422-622182973.jpg",
+                              "width": 104,
+                              "height": 104,
+                              "radius": 14
+                            }
+                          ]
+                        },
+                        {
+                          "type": "column",
+                          "align": "center",
+                          "gap": 5,
+                          "action": {
+                            "type": "product",
+                            "id": "6afc63bf3550692b8fbfc8a9"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "₹1,250",
+                              "size": 11,
+                              "color": "#787676",
+                              "strike": true
+                            },
+                            {
+                              "type": "box",
+                              "color": "#292526",
+                              "radius": 8,
+                              "padding": [
+                                9,
+                                3
+                              ],
+                              "child": {
+                                "type": "text",
+                                "text": "₹999",
+                                "size": 15,
+                                "weight": 800,
+                                "color": "#FFFFFF"
+                              }
+                            },
+                            {
+                              "type": "box",
+                              "width": 104,
+                              "child": {
+                                "type": "text",
+                                "text": "Men's Vintage Washed Wide Leg Baggy Denim Jeans – Black Brown shade",
+                                "size": 11.5,
+                                "weight": 600,
+                                "align": "center",
+                                "maxLines": 1
+                              }
+                            },
+                            {
+                              "type": "image",
+                              "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794926005486-56671595.jpg",
+                              "width": 104,
+                              "height": 104,
+                              "radius": 14
+                            }
+                          ]
+                        },
+                        {
+                          "type": "column",
+                          "align": "center",
+                          "gap": 5,
+                          "action": {
+                            "type": "product",
+                            "id": "6b091ed23550692b8fc953eb"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "₹1,250",
+                              "size": 11,
+                              "color": "#787676",
+                              "strike": true
+                            },
+                            {
+                              "type": "box",
+                              "color": "#292526",
+                              "radius": 8,
+                              "padding": [
+                                9,
+                                3
+                              ],
+                              "child": {
+                                "type": "text",
+                                "text": "₹1,100",
+                                "size": 15,
+                                "weight": 800,
+                                "color": "#FFFFFF"
+                              }
+                            },
+                            {
+                              "type": "box",
+                              "width": 104,
+                              "child": {
+                                "type": "text",
+                                "text": "Graphic Streetwear T shirt",
+                                "size": 11.5,
+                                "weight": 600,
+                                "align": "center",
+                                "maxLines": 1
+                              }
+                            },
+                            {
+                              "type": "image",
+                              "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795760822269-769770080.jpg",
+                              "width": 104,
+                              "height": 104,
+                              "radius": 14
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "column",
+                "flex": 8,
+                "gap": 8,
+                "align": "stretch",
+                "children": [
+                  {
+                    "type": "row",
+                    "gap": 8,
+                    "children": [
+                      {
+                        "type": "stack",
+                        "flex": 1,
+                        "action": {
+                          "type": "product",
+                          "id": "6b0ac85d3550692b8fcaaeee"
+                        },
+                        "children": [
+                          {
+                            "type": "box",
+                            "color": "#FFFFFF",
+                            "radius": 18,
+                            "height": 118,
+                            "padding": [
+                              8,
+                              16,
+                              8,
+                              8
+                            ],
+                            "child": {
+                              "type": "column",
+                              "align": "center",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "box",
+                                  "width": 96,
+                                  "child": {
+                                    "type": "text",
+                                    "text": "Squeeze The Ideas Over Sized Hoodie",
+                                    "size": 11.5,
+                                    "weight": 700,
+                                    "align": "center",
+                                    "maxLines": 1
+                                  }
+                                },
+                                {
+                                  "type": "image",
+                                  "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795868855819-930530689.jpg",
+                                  "width": 70,
+                                  "height": 66,
+                                  "radius": 10
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "box",
+                            "at": "topCenter",
+                            "color": "#292526",
+                            "radius": 7,
+                            "padding": [
+                              8,
+                              2
+                            ],
+                            "child": {
+                              "type": "text",
+                              "text": "7% off",
+                              "size": 9.5,
+                              "weight": 800,
+                              "color": "#CAFE38"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "type": "stack",
+                        "flex": 1,
+                        "action": {
+                          "type": "product",
+                          "id": "6b09231c3550692b8fc95795"
+                        },
+                        "children": [
+                          {
+                            "type": "box",
+                            "color": "#FFFFFF",
+                            "radius": 18,
+                            "height": 118,
+                            "padding": [
+                              8,
+                              16,
+                              8,
+                              8
+                            ],
+                            "child": {
+                              "type": "column",
+                              "align": "center",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "box",
+                                  "width": 96,
+                                  "child": {
+                                    "type": "text",
+                                    "text": "Graphic Streetwear T Shirt",
+                                    "size": 11.5,
+                                    "weight": 700,
+                                    "align": "center",
+                                    "maxLines": 1
+                                  }
+                                },
+                                {
+                                  "type": "image",
+                                  "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795760995179-163589182.jpg",
+                                  "width": 70,
+                                  "height": 66,
+                                  "radius": 10
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "box",
+                            "at": "topCenter",
+                            "color": "#292526",
+                            "radius": 7,
+                            "padding": [
+                              8,
+                              2
+                            ],
+                            "child": {
+                              "type": "text",
+                              "text": "8% off",
+                              "size": 9.5,
+                              "weight": 800,
+                              "color": "#CAFE38"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "row",
+                    "gap": 8,
+                    "children": [
+                      {
+                        "type": "stack",
+                        "flex": 1,
+                        "action": {
+                          "type": "product",
+                          "id": "6ae5cc0e32093106aa79e473"
+                        },
+                        "children": [
+                          {
+                            "type": "box",
+                            "color": "#FFFFFF",
+                            "radius": 18,
+                            "height": 118,
+                            "padding": [
+                              8,
+                              16,
+                              8,
+                              8
+                            ],
+                            "child": {
+                              "type": "column",
+                              "align": "center",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "box",
+                                  "width": 96,
+                                  "child": {
+                                    "type": "text",
+                                    "text": "Designer suit",
+                                    "size": 11.5,
+                                    "weight": 700,
+                                    "align": "center",
+                                    "maxLines": 1
+                                  }
+                                },
+                                {
+                                  "type": "image",
+                                  "url": "https://zatchP.b-cdn.net/zatch/products/1793444913492-473175573.jpeg",
+                                  "width": 70,
+                                  "height": 66,
+                                  "radius": 10
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "box",
+                            "at": "topCenter",
+                            "color": "#292526",
+                            "radius": 7,
+                            "padding": [
+                              8,
+                              2
+                            ],
+                            "child": {
+                              "type": "text",
+                              "text": "New in",
+                              "size": 9.5,
+                              "weight": 800,
+                              "color": "#CAFE38"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "type": "box",
+                        "flex": 1,
+                        "color": "#292526",
+                        "radius": 18,
+                        "height": 118,
+                        "padding": 10,
+                        "child": {
+                          "type": "column",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "NAME",
+                              "size": 22,
+                              "weight": 800,
+                              "color": "#CAFE38",
+                              "italic": true,
+                              "lineHeight": 1.0
+                            },
+                            {
+                              "type": "text",
+                              "text": "YOUR",
+                              "size": 22,
+                              "weight": 800,
+                              "color": "#FFFFFF",
+                              "italic": true,
+                              "lineHeight": 1.0
+                            },
+                            {
+                              "type": "text",
+                              "text": "PRICE",
+                              "size": 22,
+                              "weight": 800,
+                              "color": "#CAFE38",
+                              "italic": true,
+                              "lineHeight": 1.0
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "bargain",
+      "style": "hero",
+      "title": "Name your price"
+    },
+    {
+      "type": "live",
+      "style": "rings",
+      "title": "On air now"
+    },
+    {
+      "type": "custom",
+      "body": {
+        "type": "column",
+        "gap": 12,
+        "padding": [
+          12,
+          16,
+          12,
+          8
+        ],
+        "align": "stretch",
+        "children": [
+          {
+            "type": "box",
+            "padding": [
+              4,
+              0
+            ],
+            "child": {
+              "type": "text",
+              "text": "Fresh drops",
+              "size": 18,
+              "weight": 800
+            }
+          },
+          {
+            "type": "row",
+            "gap": 8,
+            "children": [
+              {
+                "type": "column",
+                "flex": 1,
+                "gap": 5,
+                "align": "center",
+                "action": {
+                  "type": "product",
+                  "id": "6ae5cf4032093106aa79ec39"
+                },
+                "children": [
+                  {
+                    "type": "box",
+                    "color": "#F1F7E4",
+                    "radius": 16,
+                    "padding": 6,
+                    "child": {
+                      "type": "image",
+                      "url": "https://zatchP.b-cdn.net/zatch/products/1793445713284-880519457.png",
+                      "width": 66,
+                      "height": 70,
+                      "radius": 11
+                    }
+                  },
+                  {
+                    "type": "box",
+                    "width": 78,
+                    "child": {
+                      "type": "text",
+                      "text": "Designer Lehenga",
+                      "size": 11,
+                      "weight": 600,
+                      "align": "center",
+                      "maxLines": 2,
+                      "lineHeight": 1.2
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "₹7,500",
+                    "size": 12,
+                    "weight": 800
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "flex": 1,
+                "gap": 5,
+                "align": "center",
+                "action": {
+                  "type": "product",
+                  "id": "6ae5cc0e32093106aa79e473"
+                },
+                "children": [
+                  {
+                    "type": "box",
+                    "color": "#F1F7E4",
+                    "radius": 16,
+                    "padding": 6,
+                    "child": {
+                      "type": "image",
+                      "url": "https://zatchP.b-cdn.net/zatch/products/1793444913492-473175573.jpeg",
+                      "width": 66,
+                      "height": 70,
+                      "radius": 11
+                    }
+                  },
+                  {
+                    "type": "box",
+                    "width": 78,
+                    "child": {
+                      "type": "text",
+                      "text": "Designer suit",
+                      "size": 11,
+                      "weight": 600,
+                      "align": "center",
+                      "maxLines": 2,
+                      "lineHeight": 1.2
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "₹2,000",
+                    "size": 12,
+                    "weight": 800
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "flex": 1,
+                "gap": 5,
+                "align": "center",
+                "action": {
+                  "type": "product",
+                  "id": "6ae5cb2032093106aa79e298"
+                },
+                "children": [
+                  {
+                    "type": "box",
+                    "color": "#F1F7E4",
+                    "radius": 16,
+                    "padding": 6,
+                    "child": {
+                      "type": "image",
+                      "url": "https://zatchP.b-cdn.net/zatch/products/1793444672830-420764914.jpeg",
+                      "width": 66,
+                      "height": 70,
+                      "radius": 11
+                    }
+                  },
+                  {
+                    "type": "box",
+                    "width": 78,
+                    "child": {
+                      "type": "text",
+                      "text": "Designer plated lehenga",
+                      "size": 11,
+                      "weight": 600,
+                      "align": "center",
+                      "maxLines": 2,
+                      "lineHeight": 1.2
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "₹14,000",
+                    "size": 12,
+                    "weight": 800
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "flex": 1,
+                "gap": 5,
+                "align": "center",
+                "action": {
+                  "type": "product",
+                  "id": "6ae5c76332093106aa79d9c9"
+                },
+                "children": [
+                  {
+                    "type": "box",
+                    "color": "#F1F7E4",
+                    "radius": 16,
+                    "padding": 6,
+                    "child": {
+                      "type": "image",
+                      "url": "https://zatchP.b-cdn.net/zatch/products/1793443702899-241739262.jpeg",
+                      "width": 66,
+                      "height": 70,
+                      "radius": 11
+                    }
+                  },
+                  {
+                    "type": "box",
+                    "width": 78,
+                    "child": {
+                      "type": "text",
+                      "text": "Designer Saree",
+                      "size": 11,
+                      "weight": 600,
+                      "align": "center",
+                      "maxLines": 2,
+                      "lineHeight": 1.2
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "₹12,000",
+                    "size": 12,
+                    "weight": 800
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "gap": 8,
+            "children": [
+              {
+                "type": "column",
+                "flex": 1,
+                "gap": 5,
+                "align": "center",
+                "action": {
+                  "type": "product",
+                  "id": "6b0676603550692b8fc70d69"
+                },
+                "children": [
+                  {
+                    "type": "box",
+                    "color": "#F1F7E4",
+                    "radius": 16,
+                    "padding": 6,
+                    "child": {
+                      "type": "image",
+                      "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795586535514-51658312.png",
+                      "width": 66,
+                      "height": 70,
+                      "radius": 11
+                    }
+                  },
+                  {
+                    "type": "box",
+                    "width": 78,
+                    "child": {
+                      "type": "text",
+                      "text": "Graphic Streetwear Tee",
+                      "size": 11,
+                      "weight": 600,
+                      "align": "center",
+                      "maxLines": 2,
+                      "lineHeight": 1.2
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "₹1,150",
+                    "size": 12,
+                    "weight": 800
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "flex": 1,
+                "gap": 5,
+                "align": "center",
+                "action": {
+                  "type": "product",
+                  "id": "6afc6ccf3550692b8fbfdfd1"
+                },
+                "children": [
+                  {
+                    "type": "box",
+                    "color": "#F1F7E4",
+                    "radius": 16,
+                    "padding": 6,
+                    "child": {
+                      "type": "image",
+                      "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794928010902-151310831.jpg",
+                      "width": 66,
+                      "height": 70,
+                      "radius": 11
+                    }
+                  },
+                  {
+                    "type": "box",
+                    "width": 78,
+                    "child": {
+                      "type": "text",
+                      "text": "El Pelo Men's Checkered Cotton-Wool Blend Casual Shirt with Graphic Prints",
+                      "size": 11,
+                      "weight": 600,
+                      "align": "center",
+                      "maxLines": 2,
+                      "lineHeight": 1.2
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "₹1,150",
+                    "size": 12,
+                    "weight": 800
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "flex": 1,
+                "gap": 5,
+                "align": "center",
+                "action": {
+                  "type": "product",
+                  "id": "6afc6b123550692b8fbfdc81"
+                },
+                "children": [
+                  {
+                    "type": "box",
+                    "color": "#F1F7E4",
+                    "radius": 16,
+                    "padding": 6,
+                    "child": {
+                      "type": "image",
+                      "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794927496327-716564359.jpg",
+                      "width": 66,
+                      "height": 70,
+                      "radius": 11
+                    }
+                  },
+                  {
+                    "type": "box",
+                    "width": 78,
+                    "child": {
+                      "type": "text",
+                      "text": "Mark Jillion Men's Textured Short Sleeve Casual Shirt Jacquar fabric",
+                      "size": 11,
+                      "weight": 600,
+                      "align": "center",
+                      "maxLines": 2,
+                      "lineHeight": 1.2
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "₹800",
+                    "size": 12,
+                    "weight": 800
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "flex": 1,
+                "gap": 5,
+                "align": "center",
+                "action": {
+                  "type": "product",
+                  "id": "6afc63bf3550692b8fbfc8a9"
+                },
+                "children": [
+                  {
+                    "type": "box",
+                    "color": "#F1F7E4",
+                    "radius": 16,
+                    "padding": 6,
+                    "child": {
+                      "type": "image",
+                      "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794926005486-56671595.jpg",
+                      "width": 66,
+                      "height": 70,
+                      "radius": 11
+                    }
+                  },
+                  {
+                    "type": "box",
+                    "width": 78,
+                    "child": {
+                      "type": "text",
+                      "text": "Men's Vintage Washed Wide Leg Baggy Denim Jeans – Black Brown shade",
+                      "size": 11,
+                      "weight": 600,
+                      "align": "center",
+                      "maxLines": 2,
+                      "lineHeight": 1.2
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "₹999",
+                    "size": 12,
+                    "weight": 800
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "followers",
+      "style": "cards",
+      "title": "Stores in spotlight"
+    },
+    {
+      "type": "custom",
+      "body": {
+        "type": "box",
+        "margin": [
+          16,
+          14,
+          16,
+          4
+        ],
+        "radius": 24,
+        "gradient": [
+          "#B3122B",
+          "#7A0C1E"
+        ],
+        "child": {
+          "type": "row",
+          "align": "center",
+          "children": [
+            {
+              "type": "column",
+              "flex": 1,
+              "gap": 6,
+              "padding": [
+                18,
+                18,
+                8,
+                18
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Christmas week on Zatch",
+                  "size": 21,
+                  "weight": 800,
+                  "color": "#FFFFFF",
+                  "lineHeight": 1.15,
+                  "maxLines": 2
+                },
+                {
+                  "type": "text",
+                  "text": "Haggle on gifts before they sell out.",
+                  "size": 13,
+                  "color": "#FFD9C2",
+                  "maxLines": 2
+                },
+                {
+                  "type": "spacer",
+                  "size": 4
+                },
+                {
+                  "type": "button",
+                  "label": "Shop gifts",
+                  "action": {
+                    "type": "product",
+                    "id": "6b0ac85d3550692b8fcaaeee"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795868855819-930530689.jpg",
+              "width": 124,
+              "height": 150
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "banners"
+    },
+    {
+      "type": "topPicks",
+      "style": "grid",
+      "title": "Top picks this week"
+    },
+    {
+      "type": "trending",
+      "title": "Trending bits"
+    }
+  ],
+  "tabs": {
+    "Beauty & Personal Care": {
+      "theme": {
+        "chrome": "immersive",
+        "cartPill": true,
+        "background": "#FFFFFF",
+        "backdropHeight": 420,
+        "backdrop": [
+          "#FFB8DA",
+          "#FFD6EA",
+          "#FFF0F7",
+          "#FFFFFF"
+        ],
+        "searchHints": [
+          "face serum",
+          "lip balm",
+          "body lotion",
+          "hair mask"
+        ]
+      },
+      "sections": [
+        {
+          "type": "bargain",
+          "style": "hero",
+          "title": "Name your price"
+        },
+        {
+          "type": "live",
+          "style": "rings",
+          "title": "On air now"
+        },
+        {
+          "type": "followers",
+          "style": "cards",
+          "title": "Stores in spotlight"
+        },
+        {
+          "type": "banners"
+        },
+        {
+          "type": "topPicks",
+          "style": "grid",
+          "title": "Top picks this week"
+        },
+        {
+          "type": "trending",
+          "title": "Trending bits"
+        }
+      ]
+    },
+    "Women’s Fashion": {
+      "theme": {
+        "chrome": "immersive",
+        "cartPill": true,
+        "background": "#FFFFFF",
+        "backdropHeight": 420,
+        "backdrop": [
+          "#D9C8FF",
+          "#EADFFF",
+          "#F7F2FF",
+          "#FFFFFF"
+        ],
+        "searchHints": [
+          "sarees",
+          "lehenga",
+          "kurta set",
+          "designer suit"
+        ]
+      },
+      "sections": [
+        {
+          "type": "bargain",
+          "style": "hero",
+          "title": "Name your price"
+        },
+        {
+          "type": "live",
+          "style": "rings",
+          "title": "On air now"
+        },
+        {
+          "type": "followers",
+          "style": "cards",
+          "title": "Stores in spotlight"
+        },
+        {
+          "type": "banners"
+        },
+        {
+          "type": "topPicks",
+          "style": "grid",
+          "title": "Top picks this week"
+        },
+        {
+          "type": "trending",
+          "title": "Trending bits"
+        }
+      ]
+    },
+    "Home Decor": {
+      "theme": {
+        "chrome": "immersive",
+        "cartPill": true,
+        "background": "#FFFFFF",
+        "backdropHeight": 420,
+        "backdrop": [
+          "#FFD9A8",
+          "#FFE9CC",
+          "#FFF6EA",
+          "#FFFFFF"
+        ],
+        "searchHints": [
+          "lamps",
+          "wall art",
+          "cushions",
+          "vases"
+        ]
+      },
+      "sections": [
+        {
+          "type": "bargain",
+          "style": "hero",
+          "title": "Name your price"
+        },
+        {
+          "type": "live",
+          "style": "rings",
+          "title": "On air now"
+        },
+        {
+          "type": "followers",
+          "style": "cards",
+          "title": "Stores in spotlight"
+        },
+        {
+          "type": "banners"
+        },
+        {
+          "type": "topPicks",
+          "style": "grid",
+          "title": "Top picks this week"
+        },
+        {
+          "type": "trending",
+          "title": "Trending bits"
+        }
+      ]
+    }
+  }
+}
