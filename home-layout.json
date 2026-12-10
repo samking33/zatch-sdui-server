@@ -1,22 +1,1955 @@
 {
-  "sections": [
-    {
-      "type": "banners"
-    },
-    {
-      "type": "live"
-    },
-    {
-      "type": "bargain"
-    },
-    {
-      "type": "followers"
-    },
-    {
-      "type": "topPicks"
-    },
-    {
-      "type": "trending"
+ "theme": {
+  "chrome": "immersive",
+  "font": "figtree",
+  "kicker": "Bargain live with sellers",
+  "title": "Zatch Week",
+  "headerForeground": "#1C1C1C",
+  "searchFill": "#B3FFFFFF",
+  "cartPill": true,
+  "nav": "floating",
+  "extraTabs": [
+   "Christmas"
+  ],
+  "background": "#FFFFFF",
+  "searchHints": [
+   "sarees",
+   "hoodies",
+   "face serum",
+   "kurta set",
+   "honey",
+   "scented candle",
+   "denim"
+  ],
+  "backdrop": [
+   "#FAC2C3",
+   "#F9CDDC",
+   "#F9C0DA",
+   "#F9AFD4"
+  ],
+  "backdropHeight": 770
+ },
+ "sections": [
+  {
+   "type": "custom",
+   "body": {
+    "type": "box",
+    "height": 112,
+    "padding": [
+     0,
+     14,
+     0,
+     4
+    ],
+    "child": {
+     "type": "rotator",
+     "interval": 3200,
+     "children": [
+      {
+       "type": "column",
+       "align": "center",
+       "children": [
+        {
+         "type": "text",
+         "text": "BIG",
+         "size": 17,
+         "weight": 900,
+         "color": "#E2245F",
+         "spacing": 1
+        },
+        {
+         "type": "text",
+         "text": "Bargain Bash",
+         "size": 46,
+         "weight": 900,
+         "font": "display",
+         "italic": true,
+         "lineHeight": 1.0,
+         "gradient": [
+          "#FF5E9A",
+          "#D81B60"
+         ]
+        },
+        {
+         "type": "text",
+         "text": "11th – 13th DEC",
+         "size": 12,
+         "weight": 800,
+         "italic": true,
+         "color": "#7A1238"
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "align": "center",
+       "gap": 4,
+       "children": [
+        {
+         "type": "text",
+         "text": "POWERED BY",
+         "size": 20,
+         "weight": 900,
+         "color": "#E2245F",
+         "spacing": 1.5
+        },
+        {
+         "type": "text",
+         "text": "Sellers going live across India",
+         "size": 15,
+         "weight": 700,
+         "color": "#1C1C1C"
+        }
+       ]
+      }
+     ]
     }
-  ]
+   }
+  },
+  {
+   "type": "custom",
+   "body": {
+    "type": "box",
+    "margin": [
+     12,
+     6,
+     12,
+     10
+    ],
+    "color": "#B3FFFFFF",
+    "radius": 20,
+    "padding": [
+     6,
+     6,
+     12,
+     6
+    ],
+    "child": {
+     "type": "row",
+     "align": "center",
+     "gap": 8,
+     "children": [
+      {
+       "type": "image",
+       "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794939284738-341959747.jpg",
+       "width": 30,
+       "height": 30,
+       "radius": 8
+      },
+      {
+       "type": "box",
+       "flex": 1,
+       "child": {
+        "type": "text",
+        "text": "Make an offer on any product, the seller replies live",
+        "size": 13.5,
+        "weight": 600,
+        "color": "#1C1C1C",
+        "maxLines": 1
+       }
+      },
+      {
+       "type": "text",
+       "text": "›",
+       "size": 18,
+       "weight": 700,
+       "color": "#1C1C1C"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "custom",
+   "body": {
+    "type": "row",
+    "gap": 8,
+    "padding": [
+     12,
+     12,
+     12,
+     10
+    ],
+    "children": [
+     {
+      "type": "box",
+      "flex": 1,
+      "height": 308,
+      "radius": 18,
+      "gradient": [
+       "#FFF7EE",
+       "#FFE4EF"
+      ],
+      "padding": [
+       6,
+       12,
+       6,
+       6
+      ],
+      "child": {
+       "type": "column",
+       "align": "center",
+       "gap": 6,
+       "children": [
+        {
+         "type": "text",
+         "text": "TOP",
+         "size": 24,
+         "weight": 900,
+         "color": "#F06490",
+         "lineHeight": 1.0
+        },
+        {
+         "type": "text",
+         "text": "DEALS",
+         "size": 15,
+         "weight": 900,
+         "color": "#F06490",
+         "lineHeight": 1.0
+        },
+        {
+         "type": "rotator",
+         "interval": 2200,
+         "children": [
+          {
+           "type": "column",
+           "align": "center",
+           "gap": 4,
+           "action": {
+            "type": "product",
+            "id": "6ae29b185445a41534e94eea"
+           },
+           "children": [
+            {
+             "type": "box",
+             "color": "#2A292A",
+             "radius": 6,
+             "padding": [
+              7,
+              2
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹1,699",
+              "size": 12,
+              "weight": 700,
+              "color": "#FFFFFF",
+              "strike": true
+             }
+            },
+            {
+             "type": "box",
+             "color": "#E85D8A",
+             "radius": 8,
+             "padding": [
+              9,
+              3
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹679",
+              "size": 17,
+              "weight": 900,
+              "color": "#FFFFFF"
+             }
+            },
+            {
+             "type": "box",
+             "width": 104,
+             "child": {
+              "type": "text",
+              "text": "Men’s White Leaf Print Shirt",
+              "size": 12.5,
+              "weight": 700,
+              "color": "#1C1C1C",
+              "align": "center",
+              "maxLines": 1
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchP.b-cdn.net/zatch/products/variants/1793235750873-552071578.jpg",
+             "width": 104,
+             "height": 116,
+             "radius": 10
+            }
+           ]
+          },
+          {
+           "type": "column",
+           "align": "center",
+           "gap": 4,
+           "action": {
+            "type": "product",
+            "id": "6ae298075445a41534e947d6"
+           },
+           "children": [
+            {
+             "type": "box",
+             "color": "#2A292A",
+             "radius": 6,
+             "padding": [
+              7,
+              2
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹1,699",
+              "size": 12,
+              "weight": 700,
+              "color": "#FFFFFF",
+              "strike": true
+             }
+            },
+            {
+             "type": "box",
+             "color": "#E85D8A",
+             "radius": 8,
+             "padding": [
+              9,
+              3
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹679",
+              "size": 17,
+              "weight": 900,
+              "color": "#FFFFFF"
+             }
+            },
+            {
+             "type": "box",
+             "width": 104,
+             "child": {
+              "type": "text",
+              "text": "Men’s Light Grey Floral Print Shirt",
+              "size": 12.5,
+              "weight": 700,
+              "color": "#1C1C1C",
+              "align": "center",
+              "maxLines": 1
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchP.b-cdn.net/zatch/products/variants/1793234964585-579558706.jpg",
+             "width": 104,
+             "height": 116,
+             "radius": 10
+            }
+           ]
+          },
+          {
+           "type": "column",
+           "align": "center",
+           "gap": 4,
+           "action": {
+            "type": "product",
+            "id": "6ae253245445a41534e90ff6"
+           },
+           "children": [
+            {
+             "type": "box",
+             "color": "#2A292A",
+             "radius": 6,
+             "padding": [
+              7,
+              2
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹1,699",
+              "size": 12,
+              "weight": 700,
+              "color": "#FFFFFF",
+              "strike": true
+             }
+            },
+            {
+             "type": "box",
+             "color": "#E85D8A",
+             "radius": 8,
+             "padding": [
+              9,
+              3
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹679",
+              "size": 17,
+              "weight": 900,
+              "color": "#FFFFFF"
+             }
+            },
+            {
+             "type": "box",
+             "width": 104,
+             "child": {
+              "type": "text",
+              "text": "Bottle Green Printed Shirt for Men",
+              "size": 12.5,
+              "weight": 700,
+              "color": "#1C1C1C",
+              "align": "center",
+              "maxLines": 1
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchP.b-cdn.net/zatch/products/1793217343717-125211005.jpg",
+             "width": 104,
+             "height": 116,
+             "radius": 10
+            }
+           ]
+          },
+          {
+           "type": "column",
+           "align": "center",
+           "gap": 4,
+           "action": {
+            "type": "product",
+            "id": "6ae248155445a41534e8f1d7"
+           },
+           "children": [
+            {
+             "type": "box",
+             "color": "#2A292A",
+             "radius": 6,
+             "padding": [
+              7,
+              2
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹1,699",
+              "size": 12,
+              "weight": 700,
+              "color": "#FFFFFF",
+              "strike": true
+             }
+            },
+            {
+             "type": "box",
+             "color": "#E85D8A",
+             "radius": 8,
+             "padding": [
+              9,
+              3
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹679",
+              "size": 17,
+              "weight": 900,
+              "color": "#FFFFFF"
+             }
+            },
+            {
+             "type": "box",
+             "width": 104,
+             "child": {
+              "type": "text",
+              "text": "Men’s Green Floral Print Full Sleeve Shirt",
+              "size": 12.5,
+              "weight": 700,
+              "color": "#1C1C1C",
+              "align": "center",
+              "maxLines": 1
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchP.b-cdn.net/zatch/products/1793214514108-37683031.jpg",
+             "width": 104,
+             "height": 116,
+             "radius": 10
+            }
+           ]
+          },
+          {
+           "type": "column",
+           "align": "center",
+           "gap": 4,
+           "action": {
+            "type": "product",
+            "id": "6ae29c165445a41534e95150"
+           },
+           "children": [
+            {
+             "type": "box",
+             "color": "#2A292A",
+             "radius": 6,
+             "padding": [
+              7,
+              2
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹1,499",
+              "size": 12,
+              "weight": 700,
+              "color": "#FFFFFF",
+              "strike": true
+             }
+            },
+            {
+             "type": "box",
+             "color": "#E85D8A",
+             "radius": 8,
+             "padding": [
+              9,
+              3
+             ],
+             "child": {
+              "type": "text",
+              "text": "₹749",
+              "size": 17,
+              "weight": 900,
+              "color": "#FFFFFF"
+             }
+            },
+            {
+             "type": "box",
+             "width": 104,
+             "child": {
+              "type": "text",
+              "text": "Men’s Maroon Micro Shirt",
+              "size": 12.5,
+              "weight": 700,
+              "color": "#1C1C1C",
+              "align": "center",
+              "maxLines": 1
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchP.b-cdn.net/zatch/products/variants/1793236010941-228908581.jpg",
+             "width": 104,
+             "height": 116,
+             "radius": 10
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "column",
+      "flex": 2,
+      "gap": 12,
+      "children": [
+       {
+        "type": "row",
+        "gap": 8,
+        "children": [
+         {
+          "type": "stack",
+          "flex": 1,
+          "action": {
+           "type": "tab",
+           "name": "Men’s Fashion"
+          },
+          "children": [
+           {
+            "type": "box",
+            "height": 150,
+            "radius": 18,
+            "gradient": [
+             "#FFFFFF",
+             "#FFF4EA"
+            ],
+            "padding": [
+             6,
+             16,
+             6,
+             0
+            ],
+            "child": {
+             "type": "column",
+             "align": "center",
+             "gap": 6,
+             "children": [
+              {
+               "type": "box",
+               "height": 36,
+               "child": {
+                "type": "text",
+                "text": "Men's Fashion",
+                "size": 14,
+                "weight": 800,
+                "color": "#1C1C1C",
+                "align": "center",
+                "maxLines": 2,
+                "lineHeight": 1.15
+               }
+              },
+              {
+               "type": "image",
+               "url": "https://zatchP.b-cdn.net/zatch/categories/1769181903296-724448303.jpeg",
+               "width": 92,
+               "height": 74,
+               "radius": 10
+              }
+             ]
+            }
+           },
+           {
+            "type": "row",
+            "at": "topCenter",
+            "dy": -9,
+            "children": [
+             {
+              "type": "box",
+              "color": "#2A292A",
+              "radius": 6,
+              "padding": [
+               6,
+               2
+              ],
+              "child": {
+               "type": "text",
+               "text": "Up to",
+               "size": 10,
+               "weight": 800,
+               "color": "#FFFFFF"
+              }
+             },
+             {
+              "type": "box",
+              "color": "#E85D8A",
+              "radius": 6,
+              "padding": [
+               6,
+               2
+              ],
+              "child": {
+               "type": "text",
+               "text": "60% OFF",
+               "size": 10,
+               "weight": 800,
+               "color": "#FFFFFF"
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "stack",
+          "flex": 1,
+          "action": {
+           "type": "tab",
+           "name": "Beauty & Personal Care"
+          },
+          "children": [
+           {
+            "type": "box",
+            "height": 150,
+            "radius": 18,
+            "gradient": [
+             "#FFFFFF",
+             "#FFF4EA"
+            ],
+            "padding": [
+             6,
+             16,
+             6,
+             0
+            ],
+            "child": {
+             "type": "column",
+             "align": "center",
+             "gap": 6,
+             "children": [
+              {
+               "type": "box",
+               "height": 36,
+               "child": {
+                "type": "text",
+                "text": "Skin Care & Beauty",
+                "size": 14,
+                "weight": 800,
+                "color": "#1C1C1C",
+                "align": "center",
+                "maxLines": 2,
+                "lineHeight": 1.15
+               }
+              },
+              {
+               "type": "image",
+               "url": "https://zatchP.b-cdn.net/zatch/categories/1769179748177-632822461.jpeg",
+               "width": 92,
+               "height": 74,
+               "radius": 10
+              }
+             ]
+            }
+           },
+           {
+            "type": "row",
+            "at": "topCenter",
+            "dy": -9,
+            "children": [
+             {
+              "type": "box",
+              "color": "#2A292A",
+              "radius": 6,
+              "padding": [
+               6,
+               2
+              ],
+              "child": {
+               "type": "text",
+               "text": "Up to",
+               "size": 10,
+               "weight": 800,
+               "color": "#FFFFFF"
+              }
+             },
+             {
+              "type": "box",
+              "color": "#E85D8A",
+              "radius": 6,
+              "padding": [
+               6,
+               2
+              ],
+              "child": {
+               "type": "text",
+               "text": "50% OFF",
+               "size": 10,
+               "weight": 800,
+               "color": "#FFFFFF"
+              }
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "row",
+        "gap": 8,
+        "children": [
+         {
+          "type": "stack",
+          "flex": 1,
+          "action": {
+           "type": "tab",
+           "name": "Women’s Fashion"
+          },
+          "children": [
+           {
+            "type": "box",
+            "height": 150,
+            "radius": 18,
+            "gradient": [
+             "#FFFFFF",
+             "#FFF4EA"
+            ],
+            "padding": [
+             6,
+             16,
+             6,
+             0
+            ],
+            "child": {
+             "type": "column",
+             "align": "center",
+             "gap": 6,
+             "children": [
+              {
+               "type": "box",
+               "height": 36,
+               "child": {
+                "type": "text",
+                "text": "Women's Fashion",
+                "size": 14,
+                "weight": 800,
+                "color": "#1C1C1C",
+                "align": "center",
+                "maxLines": 2,
+                "lineHeight": 1.15
+               }
+              },
+              {
+               "type": "image",
+               "url": "https://zatchP.b-cdn.net/zatch/categories/1769181431871-159331449.jpeg",
+               "width": 92,
+               "height": 74,
+               "radius": 10
+              }
+             ]
+            }
+           },
+           {
+            "type": "row",
+            "at": "topCenter",
+            "dy": -9,
+            "children": [
+             {
+              "type": "box",
+              "color": "#2A292A",
+              "radius": 6,
+              "padding": [
+               6,
+               2
+              ],
+              "child": {
+               "type": "text",
+               "text": "Up to",
+               "size": 10,
+               "weight": 800,
+               "color": "#FFFFFF"
+              }
+             },
+             {
+              "type": "box",
+              "color": "#E85D8A",
+              "radius": 6,
+              "padding": [
+               6,
+               2
+              ],
+              "child": {
+               "type": "text",
+               "text": "14% OFF",
+               "size": 10,
+               "weight": 800,
+               "color": "#FFFFFF"
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "type": "box",
+          "flex": 1,
+          "height": 150,
+          "radius": 18,
+          "gradient": [
+           "#FFFFFF",
+           "#FFF4EA"
+          ],
+          "padding": 10,
+          "child": {
+           "type": "column",
+           "align": "center",
+           "children": [
+            {
+             "type": "box",
+             "height": 36,
+             "child": {
+              "type": "text",
+              "text": "NAME",
+              "size": 27,
+              "weight": 900,
+              "italic": true,
+              "lineHeight": 1.0,
+              "gradient": [
+               "#E8183F",
+               "#B60827"
+              ]
+             }
+            },
+            {
+             "type": "text",
+             "text": "YOUR",
+             "size": 27,
+             "weight": 900,
+             "italic": true,
+             "lineHeight": 1.0,
+             "gradient": [
+              "#E8183F",
+              "#B60827"
+             ]
+            },
+            {
+             "type": "text",
+             "text": "PRICE",
+             "size": 27,
+             "weight": 900,
+             "italic": true,
+             "lineHeight": 1.0,
+             "gradient": [
+              "#E8183F",
+              "#B60827"
+             ]
+            }
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "custom",
+   "body": {
+    "type": "box",
+    "edge": "scallop",
+    "color": "#FBE9C5",
+    "padding": [
+     16,
+     10,
+     16,
+     18
+    ],
+    "child": {
+     "type": "row",
+     "justify": "center",
+     "align": "center",
+     "gap": 8,
+     "children": [
+      {
+       "type": "text",
+       "text": "Pay only when the seller accepts your offer",
+       "size": 13.5,
+       "weight": 600,
+       "color": "#1C1C1C"
+      },
+      {
+       "type": "box",
+       "color": "#1C1C1C",
+       "radius": 11,
+       "width": 22,
+       "height": 22,
+       "child": {
+        "type": "column",
+        "align": "center",
+        "children": [
+         {
+          "type": "text",
+          "text": "›",
+          "size": 15,
+          "weight": 800,
+          "color": "#FFFFFF"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "topPicks",
+   "style": "blinkit",
+   "title": "Top picks this week"
+  },
+  {
+   "type": "custom",
+   "body": {
+    "type": "column",
+    "gap": 12,
+    "padding": [
+     12,
+     18,
+     12,
+     8
+    ],
+    "align": "stretch",
+    "children": [
+     {
+      "type": "box",
+      "padding": [
+       4,
+       0
+      ],
+      "child": {
+       "type": "text",
+       "text": "Shop by category",
+       "size": 19,
+       "weight": 800,
+       "color": "#1C1C1C"
+      }
+     },
+     {
+      "type": "row",
+      "gap": 6,
+      "children": [
+       {
+        "type": "column",
+        "flex": 1,
+        "gap": 6,
+        "align": "center",
+        "action": {
+         "type": "tab",
+         "name": "Women’s Fashion"
+        },
+        "children": [
+         {
+          "type": "box",
+          "color": "#E9F3F5",
+          "radius": 16,
+          "padding": 6,
+          "child": {
+           "type": "image",
+           "url": "https://zatchP.b-cdn.net/zatch/categories/1769181431871-159331449.jpeg",
+           "width": 66,
+           "height": 70,
+           "radius": 10
+          }
+         },
+         {
+          "type": "box",
+          "width": 80,
+          "child": {
+           "type": "text",
+           "text": "Women's Fashion",
+           "size": 12.5,
+           "weight": 600,
+           "color": "#1C1C1C",
+           "align": "center",
+           "maxLines": 2,
+           "lineHeight": 1.2
+          },
+          "height": 32
+         }
+        ]
+       },
+       {
+        "type": "column",
+        "flex": 1,
+        "gap": 6,
+        "align": "center",
+        "action": {
+         "type": "tab",
+         "name": "Men’s Fashion"
+        },
+        "children": [
+         {
+          "type": "box",
+          "color": "#E9F3F5",
+          "radius": 16,
+          "padding": 6,
+          "child": {
+           "type": "image",
+           "url": "https://zatchP.b-cdn.net/zatch/categories/1769181903296-724448303.jpeg",
+           "width": 66,
+           "height": 70,
+           "radius": 10
+          }
+         },
+         {
+          "type": "box",
+          "width": 80,
+          "child": {
+           "type": "text",
+           "text": "Men's Fashion",
+           "size": 12.5,
+           "weight": 600,
+           "color": "#1C1C1C",
+           "align": "center",
+           "maxLines": 2,
+           "lineHeight": 1.2
+          },
+          "height": 32
+         }
+        ]
+       },
+       {
+        "type": "column",
+        "flex": 1,
+        "gap": 6,
+        "align": "center",
+        "action": {
+         "type": "tab",
+         "name": "Beauty & Personal Care"
+        },
+        "children": [
+         {
+          "type": "box",
+          "color": "#E9F3F5",
+          "radius": 16,
+          "padding": 6,
+          "child": {
+           "type": "image",
+           "url": "https://zatchP.b-cdn.net/zatch/categories/1769179748177-632822461.jpeg",
+           "width": 66,
+           "height": 70,
+           "radius": 10
+          }
+         },
+         {
+          "type": "box",
+          "width": 80,
+          "child": {
+           "type": "text",
+           "text": "Beauty & Personal Care",
+           "size": 12.5,
+           "weight": 600,
+           "color": "#1C1C1C",
+           "align": "center",
+           "maxLines": 2,
+           "lineHeight": 1.2
+          },
+          "height": 32
+         }
+        ]
+       },
+       {
+        "type": "column",
+        "flex": 1,
+        "gap": 6,
+        "align": "center",
+        "action": {
+         "type": "tab",
+         "name": "Home Decor"
+        },
+        "children": [
+         {
+          "type": "box",
+          "color": "#E9F3F5",
+          "radius": 16,
+          "padding": 6,
+          "child": {
+           "type": "image",
+           "url": "https://zatchP.b-cdn.net/zatch/categories/1769181985887-340338173.jpeg",
+           "width": 66,
+           "height": 70,
+           "radius": 10
+          }
+         },
+         {
+          "type": "box",
+          "width": 80,
+          "child": {
+           "type": "text",
+           "text": "Home Decor",
+           "size": 12.5,
+           "weight": 600,
+           "color": "#1C1C1C",
+           "align": "center",
+           "maxLines": 2,
+           "lineHeight": 1.2
+          },
+          "height": 32
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "row",
+      "gap": 6,
+      "children": [
+       {
+        "type": "column",
+        "flex": 1,
+        "gap": 6,
+        "align": "center",
+        "action": {
+         "type": "tab",
+         "name": "Bed & Bath"
+        },
+        "children": [
+         {
+          "type": "box",
+          "color": "#E9F3F5",
+          "radius": 16,
+          "padding": 6,
+          "child": {
+           "type": "image",
+           "url": "https://zatchP.b-cdn.net/zatch/categories/1769180499481-604050450.jpeg",
+           "width": 66,
+           "height": 70,
+           "radius": 10
+          }
+         },
+         {
+          "type": "box",
+          "width": 80,
+          "child": {
+           "type": "text",
+           "text": "Bed & Bath",
+           "size": 12.5,
+           "weight": 600,
+           "color": "#1C1C1C",
+           "align": "center",
+           "maxLines": 2,
+           "lineHeight": 1.2
+          },
+          "height": 32
+         }
+        ]
+       },
+       {
+        "type": "column",
+        "flex": 1,
+        "gap": 6,
+        "align": "center",
+        "action": {
+         "type": "tab",
+         "name": "Electronics"
+        },
+        "children": [
+         {
+          "type": "box",
+          "color": "#E9F3F5",
+          "radius": 16,
+          "padding": 6,
+          "child": {
+           "type": "image",
+           "url": "https://zatchP.b-cdn.net/zatch/categories/1771687106495-298968263.png",
+           "width": 66,
+           "height": 70,
+           "radius": 10
+          }
+         },
+         {
+          "type": "box",
+          "width": 80,
+          "child": {
+           "type": "text",
+           "text": "Electronics",
+           "size": 12.5,
+           "weight": 600,
+           "color": "#1C1C1C",
+           "align": "center",
+           "maxLines": 2,
+           "lineHeight": 1.2
+          },
+          "height": 32
+         }
+        ]
+       },
+       {
+        "type": "column",
+        "flex": 1,
+        "gap": 6,
+        "align": "center",
+        "action": {
+         "type": "tab",
+         "name": "Men’s Accessories"
+        },
+        "children": [
+         {
+          "type": "box",
+          "color": "#E9F3F5",
+          "radius": 16,
+          "padding": 6,
+          "child": {
+           "type": "image",
+           "url": "https://zatchP.b-cdn.net/zatch/categories/1779144115283-288118811.jpg",
+           "width": 66,
+           "height": 70,
+           "radius": 10
+          }
+         },
+         {
+          "type": "box",
+          "width": 80,
+          "child": {
+           "type": "text",
+           "text": "Men's Accessories",
+           "size": 12.5,
+           "weight": 600,
+           "color": "#1C1C1C",
+           "align": "center",
+           "maxLines": 2,
+           "lineHeight": 1.2
+          },
+          "height": 32
+         }
+        ]
+       },
+       {
+        "type": "column",
+        "flex": 1,
+        "gap": 6,
+        "align": "center",
+        "action": {
+         "type": "tab",
+         "name": "Women's Accessories"
+        },
+        "children": [
+         {
+          "type": "box",
+          "color": "#E9F3F5",
+          "radius": 16,
+          "padding": 6,
+          "child": {
+           "type": "image",
+           "url": "https://zatchP.b-cdn.net/zatch/categories/1779144221305-746497071.jpg",
+           "width": 66,
+           "height": 70,
+           "radius": 10
+          }
+         },
+         {
+          "type": "box",
+          "width": 80,
+          "child": {
+           "type": "text",
+           "text": "Women's Accessories",
+           "size": 12.5,
+           "weight": 600,
+           "color": "#1C1C1C",
+           "align": "center",
+           "maxLines": 2,
+           "lineHeight": 1.2
+          },
+          "height": 32
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "bargain",
+   "style": "hero",
+   "title": "Name your price"
+  },
+  {
+   "type": "live",
+   "style": "rings",
+   "title": "On air now"
+  },
+  {
+   "type": "followers",
+   "style": "cards",
+   "title": "Stores in spotlight"
+  },
+  {
+   "type": "trending",
+   "title": "Trending bits"
+  }
+ ],
+ "tabs": {
+  "Christmas": {
+   "theme": {
+    "chrome": "immersive",
+    "font": "figtree",
+    "kicker": "Christmas week on Zatch",
+    "title": "Gift it for less",
+    "headerForeground": "#FFFFFF",
+    "searchFill": "#29FFFFFF",
+    "cartPill": true,
+    "nav": "floating",
+    "extraTabs": [
+     "Christmas"
+    ],
+    "background": "#FFFFFF",
+    "searchHints": [
+     "gift wrap",
+     "plum cake",
+     "scented candle",
+     "hoodie",
+     "skincare gift set"
+    ],
+    "backdrop": [
+     "#143024",
+     "#10291D",
+     "#0E281B"
+    ],
+    "backdropHeight": 680,
+    "headerAnimation": "https://zatch-sdui.onrender.com/anim/snow.json"
+   },
+   "sections": [
+    {
+     "type": "custom",
+     "body": {
+      "type": "column",
+      "align": "center",
+      "padding": [
+       0,
+       10,
+       0,
+       4
+      ],
+      "children": [
+       {
+        "type": "text",
+        "text": "✶  GIFTS, BARGAINED  ✶",
+        "size": 12,
+        "weight": 700,
+        "color": "#E9D6A8",
+        "spacing": 1.2
+       },
+       {
+        "type": "text",
+        "text": "CHRISTMAS",
+        "size": 48,
+        "weight": 900,
+        "font": "display",
+        "italic": true,
+        "lineHeight": 1.05,
+        "gradient": [
+         "#FFF1C9",
+         "#D9B878",
+         "#A8813F"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "custom",
+     "body": {
+      "type": "column",
+      "gap": 10,
+      "padding": [
+       12,
+       8,
+       12,
+       18
+      ],
+      "children": [
+       {
+        "type": "row",
+        "gap": 8,
+        "children": [
+         {
+          "type": "box",
+          "flex": 1,
+          "height": 150,
+          "radius": 18,
+          "gradient": [
+           "#8A0B20",
+           "#5E0614"
+          ],
+          "padding": [
+           6,
+           12,
+           6,
+           0
+          ],
+          "action": {
+           "type": "product",
+           "id": "6b0ac85d3550692b8fcaaeee"
+          },
+          "child": {
+           "type": "column",
+           "align": "center",
+           "gap": 6,
+           "children": [
+            {
+             "type": "box",
+             "height": 36,
+             "child": {
+              "type": "text",
+              "text": "Hoodies & Tees",
+              "size": 14.5,
+              "weight": 700,
+              "color": "#FFD3D9",
+              "align": "center",
+              "maxLines": 2,
+              "lineHeight": 1.15
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchp.b-cdn.net/zatch/products/variants/1795868855819-930530689.jpg",
+             "width": 96,
+             "height": 82,
+             "radius": 10
+            }
+           ]
+          }
+         },
+         {
+          "type": "box",
+          "flex": 1,
+          "height": 150,
+          "radius": 18,
+          "gradient": [
+           "#8A0B20",
+           "#5E0614"
+          ],
+          "padding": [
+           6,
+           12,
+           6,
+           0
+          ],
+          "action": {
+           "type": "product",
+           "id": "6ae0402da551523fba605514"
+          },
+          "child": {
+           "type": "column",
+           "align": "center",
+           "gap": 6,
+           "children": [
+            {
+             "type": "box",
+             "height": 36,
+             "child": {
+              "type": "text",
+              "text": "Skincare Gifts",
+              "size": 14.5,
+              "weight": 700,
+              "color": "#FFD3D9",
+              "align": "center",
+              "maxLines": 2,
+              "lineHeight": 1.15
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchP.b-cdn.net/zatch/products/1793081414294-376724519.jpg",
+             "width": 96,
+             "height": 82,
+             "radius": 10
+            }
+           ]
+          }
+         },
+         {
+          "type": "box",
+          "flex": 1,
+          "height": 150,
+          "radius": 18,
+          "gradient": [
+           "#8A0B20",
+           "#5E0614"
+          ],
+          "padding": [
+           6,
+           12,
+           6,
+           0
+          ],
+          "action": {
+           "type": "product",
+           "id": "6afc992e3550692b8fbff271"
+          },
+          "child": {
+           "type": "column",
+           "align": "center",
+           "gap": 6,
+           "children": [
+            {
+             "type": "box",
+             "height": 36,
+             "child": {
+              "type": "text",
+              "text": "Honey & Treats",
+              "size": 14.5,
+              "weight": 700,
+              "color": "#FFD3D9",
+              "align": "center",
+              "maxLines": 2,
+              "lineHeight": 1.15
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchp.b-cdn.net/zatch/products/variants/1794939284738-341959747.jpg",
+             "width": 96,
+             "height": 82,
+             "radius": 10
+            }
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "type": "row",
+        "gap": 8,
+        "children": [
+         {
+          "type": "box",
+          "flex": 1,
+          "height": 150,
+          "radius": 18,
+          "gradient": [
+           "#8A0B20",
+           "#5E0614"
+          ],
+          "padding": [
+           6,
+           12,
+           6,
+           0
+          ],
+          "action": {
+           "type": "product",
+           "id": "6ae5cf4032093106aa79ec39"
+          },
+          "child": {
+           "type": "column",
+           "align": "center",
+           "gap": 6,
+           "children": [
+            {
+             "type": "box",
+             "height": 36,
+             "child": {
+              "type": "text",
+              "text": "Lehengas & Sarees",
+              "size": 14.5,
+              "weight": 700,
+              "color": "#FFD3D9",
+              "align": "center",
+              "maxLines": 2,
+              "lineHeight": 1.15
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchP.b-cdn.net/zatch/products/1793445713284-880519457.png",
+             "width": 96,
+             "height": 82,
+             "radius": 10
+            }
+           ]
+          }
+         },
+         {
+          "type": "box",
+          "flex": 1,
+          "height": 150,
+          "radius": 18,
+          "gradient": [
+           "#8A0B20",
+           "#5E0614"
+          ],
+          "padding": [
+           6,
+           12,
+           6,
+           0
+          ],
+          "action": {
+           "type": "product",
+           "id": "6adff8dda551523fba5fd685"
+          },
+          "child": {
+           "type": "column",
+           "align": "center",
+           "gap": 6,
+           "children": [
+            {
+             "type": "box",
+             "height": 36,
+             "child": {
+              "type": "text",
+              "text": "Candles & Decor",
+              "size": 14.5,
+              "weight": 700,
+              "color": "#FFD3D9",
+              "align": "center",
+              "maxLines": 2,
+              "lineHeight": 1.15
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchP.b-cdn.net/zatch/products/1793063161627-632754962.png",
+             "width": 96,
+             "height": 82,
+             "radius": 10
+            }
+           ]
+          }
+         },
+         {
+          "type": "box",
+          "flex": 1,
+          "height": 150,
+          "radius": 18,
+          "gradient": [
+           "#8A0B20",
+           "#5E0614"
+          ],
+          "padding": [
+           6,
+           12,
+           6,
+           0
+          ],
+          "action": {
+           "type": "product",
+           "id": "6ae450295445a41534ea8167"
+          },
+          "child": {
+           "type": "column",
+           "align": "center",
+           "gap": 6,
+           "children": [
+            {
+             "type": "box",
+             "height": 36,
+             "child": {
+              "type": "text",
+              "text": "Bags & Accessories",
+              "size": 14.5,
+              "weight": 700,
+              "color": "#FFD3D9",
+              "align": "center",
+              "maxLines": 2,
+              "lineHeight": 1.15
+             }
+            },
+            {
+             "type": "image",
+             "url": "https://zatchp.b-cdn.net/zatch/products/variants/1793347661124-6330049.jpg",
+             "width": 96,
+             "height": 82,
+             "radius": 10
+            }
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "custom",
+     "body": {
+      "type": "box",
+      "edge": "scallop",
+      "color": "#0E281B",
+      "height": 18
+     }
+    },
+    {
+     "type": "topPicks",
+     "style": "blinkit",
+     "title": "Gifts they will love"
+    },
+    {
+     "type": "bargain",
+     "style": "hero",
+     "title": "Bargain on gifts"
+    },
+    {
+     "type": "trending",
+     "title": "Trending this week"
+    }
+   ]
+  },
+  "Beauty & Personal Care": {
+   "theme": {
+    "chrome": "immersive",
+    "font": "figtree",
+    "kicker": "Bargain live with sellers",
+    "title": "Zatch Week",
+    "headerForeground": "#1C1C1C",
+    "searchFill": "#B3FFFFFF",
+    "cartPill": true,
+    "nav": "floating",
+    "extraTabs": [
+     "Christmas"
+    ],
+    "background": "#FFFFFF",
+    "searchHints": [
+     "face serum",
+     "lip balm",
+     "body lotion",
+     "hair mask"
+    ],
+    "backdrop": [
+     "#FAC2C3",
+     "#FBD7E6",
+     "#FFFFFF"
+    ],
+    "backdropHeight": 430
+   },
+   "sections": [
+    {
+     "type": "topPicks",
+     "style": "blinkit",
+     "title": "Top picks"
+    },
+    {
+     "type": "bargain",
+     "style": "hero",
+     "title": "Name your price"
+    },
+    {
+     "type": "live",
+     "style": "rings",
+     "title": "On air now"
+    },
+    {
+     "type": "followers",
+     "style": "cards",
+     "title": "Stores in spotlight"
+    },
+    {
+     "type": "trending",
+     "title": "Trending bits"
+    }
+   ]
+  },
+  "Women’s Fashion": {
+   "theme": {
+    "chrome": "immersive",
+    "font": "figtree",
+    "kicker": "Bargain live with sellers",
+    "title": "Zatch Week",
+    "headerForeground": "#1C1C1C",
+    "searchFill": "#B3FFFFFF",
+    "cartPill": true,
+    "nav": "floating",
+    "extraTabs": [
+     "Christmas"
+    ],
+    "background": "#FFFFFF",
+    "searchHints": [
+     "lehenga",
+     "saree",
+     "kurta set",
+     "designer suit"
+    ],
+    "backdrop": [
+     "#D9C8FF",
+     "#EADFFF",
+     "#FFFFFF"
+    ],
+    "backdropHeight": 430
+   },
+   "sections": [
+    {
+     "type": "topPicks",
+     "style": "blinkit",
+     "title": "Top picks"
+    },
+    {
+     "type": "bargain",
+     "style": "hero",
+     "title": "Name your price"
+    },
+    {
+     "type": "live",
+     "style": "rings",
+     "title": "On air now"
+    },
+    {
+     "type": "followers",
+     "style": "cards",
+     "title": "Stores in spotlight"
+    },
+    {
+     "type": "trending",
+     "title": "Trending bits"
+    }
+   ]
+  },
+  "Men’s Fashion": {
+   "theme": {
+    "chrome": "immersive",
+    "font": "figtree",
+    "kicker": "Bargain live with sellers",
+    "title": "Zatch Week",
+    "headerForeground": "#1C1C1C",
+    "searchFill": "#B3FFFFFF",
+    "cartPill": true,
+    "nav": "floating",
+    "extraTabs": [
+     "Christmas"
+    ],
+    "background": "#FFFFFF",
+    "searchHints": [
+     "hoodies",
+     "oversized tee",
+     "denim",
+     "shirts"
+    ],
+    "backdrop": [
+     "#BFE3FF",
+     "#DCEFFF",
+     "#FFFFFF"
+    ],
+    "backdropHeight": 430
+   },
+   "sections": [
+    {
+     "type": "topPicks",
+     "style": "blinkit",
+     "title": "Top picks"
+    },
+    {
+     "type": "bargain",
+     "style": "hero",
+     "title": "Name your price"
+    },
+    {
+     "type": "live",
+     "style": "rings",
+     "title": "On air now"
+    },
+    {
+     "type": "followers",
+     "style": "cards",
+     "title": "Stores in spotlight"
+    },
+    {
+     "type": "trending",
+     "title": "Trending bits"
+    }
+   ]
+  },
+  "Home Decor": {
+   "theme": {
+    "chrome": "immersive",
+    "font": "figtree",
+    "kicker": "Bargain live with sellers",
+    "title": "Zatch Week",
+    "headerForeground": "#1C1C1C",
+    "searchFill": "#B3FFFFFF",
+    "cartPill": true,
+    "nav": "floating",
+    "extraTabs": [
+     "Christmas"
+    ],
+    "background": "#FFFFFF",
+    "searchHints": [
+     "scented candle",
+     "lamps",
+     "wall art",
+     "cushions"
+    ],
+    "backdrop": [
+     "#FFD9A8",
+     "#FFE9CC",
+     "#FFFFFF"
+    ],
+    "backdropHeight": 430
+   },
+   "sections": [
+    {
+     "type": "topPicks",
+     "style": "blinkit",
+     "title": "Top picks"
+    },
+    {
+     "type": "bargain",
+     "style": "hero",
+     "title": "Name your price"
+    },
+    {
+     "type": "live",
+     "style": "rings",
+     "title": "On air now"
+    },
+    {
+     "type": "followers",
+     "style": "cards",
+     "title": "Stores in spotlight"
+    },
+    {
+     "type": "trending",
+     "title": "Trending bits"
+    }
+   ]
+  }
+ }
 }
